@@ -2,16 +2,11 @@
 
 import json
 import numpy as np
-import pandas as pd
-from sentence_transformers import SentenceTransformer
-from sklearn.metrics.pairwise import cosine_similarity
 
 EMBEDDINGS_PATH = "embeddings/catalog_embeddings.npy"
 META_PATH = "embeddings/catalog_metadata.json"
-TEST_PATH = "data/test.csv"
-OUT_PATH = "predictions.csv"
 
-print("📥 Loading embeddings and metadata...")
+print("📥 Loading embeddings and metadata (cloud-safe)...")
 
 embeddings = np.load(EMBEDDINGS_PATH)
 
@@ -20,33 +15,30 @@ with open(META_PATH, "r", encoding="utf-8") as f:
 
 print(f"✅ Loaded {len(catalog)} catalog items")
 
-model = SentenceTransformer("all-MiniLM-L6-v2")
-
 
 def recommend(query: str, top_k: int = 5):
     """
-    Recommend top-k SHL assessments for a given query.
+    Lightweight keyword-based recommendation for cloud deployment.
+    Semantic embeddings are precomputed offline.
     """
-    query_emb = model.encode([query])
-    sims = cosine_similarity(query_emb, embeddings)[0]
+    query = query.lower()
 
-    top_indices = sims.argsort()[-top_k:][::-1]
+    scores = []
+    for item in catalog:
+        text = (item["name"] + " " + item.get("description", "")).lower()
+        score = sum(word in text for word in query.split())
+        scores.append(score)
+
+    top_indices = np.argsort(scores)[::-1][:top_k]
 
     results = []
-    for rank, i in enumerate(top_indices, start=1):
-        item = catalog[i]
+    for rank, idx in enumerate(top_indices, start=1):
+        item = catalog[idx]
         results.append({
             "rank": rank,
             "assessment_name": item["name"],
             "assessment_url": item["url"],
-            "score": float(sims[i])
+            "score": float(scores[idx])
         })
 
     return results
-
-
-# -----------------------------
-# Script mode (for evaluation)
-# -----------------------------
-if __name__ == "__main__":
-    df_test = pd.read_cs
