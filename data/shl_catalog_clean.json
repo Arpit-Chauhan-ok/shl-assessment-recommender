@@ -1,0 +1,376 @@
+[
+  {
+    "name": "Administrative Professional - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/administrative-professional-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bank Collections Agent - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/bank-collections-agent-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Account Manager Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/account-manager-solution/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "AI-powered Language Proficiency Tests",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/language-evaluation/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Agency Manager Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/agency-manager-solution/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET WCF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wcf-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Go Digital and Deliver a Superior Experience",
+    "url": "https://www.shl.com/products/assessments/assessment-and-development-centers/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Personality Assessments",
+    "url": "https://www.shl.com/products/assessments/personality-assessment/",
+    "description": "",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Motivational Questionnaire",
+    "url": "https://www.shl.com/products/assessments/personality-assessment/shl-motivation-questionnaire-mq/",
+    "description": "",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET Framework 4.5",
+    "url": "https://www.shl.com/products/product-catalog/view/net-framework-4-5/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Assess Agents in a Real Contact Center Environment",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/call-center-simulations/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Cognitive Assessments",
+    "url": "https://www.shl.com/products/assessments/cognitive-assessments/",
+    "description": "",
+    "test_type": [
+      "Cognitive Ability"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bank Administrative Assistant - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/bank-administrative-assistant-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Branch Manager - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/branch-manager-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bookkeeping, Accounting, Auditing Clerk Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/bookkeeping-accounting-auditing-clerk-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bank Operations Supervisor - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/bank-operations-supervisor-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Situational Judgement Tests",
+    "url": "https://www.shl.com/products/assessments/behavioral-assessments/situation-judgement-tests-sjt/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Measure Past Performance and Future Potential",
+    "url": "https://www.shl.com/products/360/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET XAML (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-xaml-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bilingual Spanish Reservation Agent Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/bilingual-spanish-reservation-agent-solution/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Fast, Simple Technical Skill Assessment",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/technical-skills/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "The Smarter Way to Interview Talent",
+    "url": "https://www.shl.com/products/video-interviews/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Business Skills Assessment Tests for Deep Insights",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/business-skills/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Global Skills Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Accounts Receivable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Accounts Receivable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-simulation-new/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Accounts Payable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET MVVM (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvvm-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "ADO.NET (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ado-net-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Cashier Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/cashier-solution/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET WPF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wpf-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Coding Skills Assessment and Simulations",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/coding-simulations/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET MVC (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvc-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Accounts Payable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-simulation-new/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  }
+]

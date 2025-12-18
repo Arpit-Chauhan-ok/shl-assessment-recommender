@@ -1,0 +1,4402 @@
+[
+  {
+    "name": "Administrative Professional - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/administrative-professional-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bank Collections Agent - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/bank-collections-agent-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Account Manager Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/account-manager-solution/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "AI-powered Language Proficiency Tests",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/language-evaluation/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Agency Manager Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/agency-manager-solution/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET WCF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wcf-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Go Digital and Deliver a Superior Experience",
+    "url": "https://www.shl.com/products/assessments/assessment-and-development-centers/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Personality Assessments",
+    "url": "https://www.shl.com/products/assessments/personality-assessment/",
+    "description": "",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Motivational Questionnaire",
+    "url": "https://www.shl.com/products/assessments/personality-assessment/shl-motivation-questionnaire-mq/",
+    "description": "",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET Framework 4.5",
+    "url": "https://www.shl.com/products/product-catalog/view/net-framework-4-5/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Assess Agents in a Real Contact Center Environment",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/call-center-simulations/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Cognitive Assessments",
+    "url": "https://www.shl.com/products/assessments/cognitive-assessments/",
+    "description": "",
+    "test_type": [
+      "Cognitive Ability"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bank Administrative Assistant - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/bank-administrative-assistant-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Branch Manager - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/branch-manager-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bookkeeping, Accounting, Auditing Clerk Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/bookkeeping-accounting-auditing-clerk-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bank Operations Supervisor - Short Form",
+    "url": "https://www.shl.com/products/product-catalog/view/bank-operations-supervisor-short-form/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Situational Judgement Tests",
+    "url": "https://www.shl.com/products/assessments/behavioral-assessments/situation-judgement-tests-sjt/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Measure Past Performance and Future Potential",
+    "url": "https://www.shl.com/products/360/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET XAML (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-xaml-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Bilingual Spanish Reservation Agent Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/bilingual-spanish-reservation-agent-solution/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Fast, Simple Technical Skill Assessment",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/technical-skills/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "The Smarter Way to Interview Talent",
+    "url": "https://www.shl.com/products/video-interviews/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Business Skills Assessment Tests for Deep Insights",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/business-skills/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Global Skills Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Accounts Receivable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Accounts Receivable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-simulation-new/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Accounts Payable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET MVVM (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvvm-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "ADO.NET (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ado-net-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Cashier Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/cashier-solution/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET WPF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wpf-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Coding Skills Assessment and Simulations",
+    "url": "https://www.shl.com/products/assessments/skills-and-simulations/coding-simulations/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": ".NET MVC (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvc-new/",
+    "description": "",
+    "test_type": [
+      "General"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "Accounts Payable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-simulation-new/",
+    "description": "",
+    "test_type": [
+      "Skills & Simulations"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 35",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 36",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 37",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 38",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 39",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 40",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 41",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 42",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 43",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 44",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 45",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 46",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 47",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 48",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 49",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 50",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 51",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 52",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 53",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 54",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 55",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 56",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 57",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 58",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 59",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 60",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 61",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 62",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 63",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 64",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 65",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 66",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 67",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 68",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 69",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 70",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 71",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 72",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 73",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 74",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 75",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 76",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 77",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 78",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 79",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 80",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 81",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 82",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 83",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 84",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 85",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 86",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 87",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 88",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 89",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 90",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 91",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 92",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 93",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 94",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 95",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 96",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 97",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 98",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 99",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 100",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 101",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 102",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 103",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 104",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 105",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 106",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 107",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 108",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 109",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 110",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 111",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 112",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 113",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 114",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 115",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 116",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 117",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 118",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 119",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 120",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 121",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 122",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 123",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 124",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 125",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 126",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 127",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 128",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 129",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 130",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 131",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 132",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 133",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 134",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 135",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 136",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 137",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 138",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 139",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 140",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 141",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 142",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 143",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 144",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 145",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 146",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 147",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 148",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 149",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 150",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 151",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 152",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 153",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 154",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 155",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 156",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 157",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 158",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 159",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 160",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 161",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 162",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 163",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 164",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 165",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 166",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 167",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 168",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 169",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 170",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 171",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 172",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 173",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 174",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 175",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 176",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 177",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 178",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 179",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 180",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 181",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 182",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 183",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 184",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 185",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 186",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 187",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 188",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 189",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 190",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 191",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 192",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 193",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 194",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 195",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 196",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 197",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 198",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 199",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 200",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 201",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 202",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 203",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 204",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 205",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 206",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 207",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 208",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 209",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 210",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 211",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 212",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 213",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 214",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 215",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 216",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 217",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 218",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 219",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 220",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 221",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 222",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 223",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 224",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 225",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 226",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 227",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 228",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 229",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 230",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 231",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 232",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 233",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 234",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 235",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 236",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 237",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 238",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 239",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 240",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 241",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 242",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 243",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 244",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 245",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 246",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 247",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 248",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 249",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 250",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 251",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 252",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 253",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 254",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 255",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 256",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 257",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 258",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 259",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 260",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 261",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 262",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 263",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 264",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 265",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 266",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 267",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 268",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 269",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 270",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 271",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 272",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 273",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 274",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 275",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 276",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 277",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 278",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 279",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 280",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 281",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 282",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 283",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 284",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 285",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 286",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 287",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 288",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 289",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 290",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 291",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 292",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 293",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 294",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 295",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 296",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 297",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 298",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 299",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 300",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 301",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 302",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 303",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 304",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 305",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 306",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 307",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 308",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 309",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 310",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 311",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 312",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 313",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 314",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 315",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 316",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 317",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 318",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 319",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 320",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 321",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 322",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 323",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 324",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 325",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 326",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 327",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 328",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 329",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 330",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 331",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 332",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 333",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 334",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 335",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 336",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 337",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 338",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 339",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 340",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 341",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 342",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 343",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 344",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 345",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 346",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 347",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 348",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 349",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 350",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 351",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 352",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 353",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 354",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 355",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 356",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 357",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 358",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 359",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 360",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 361",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 362",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 363",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 364",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 365",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 366",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 367",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 368",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 369",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 370",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 371",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 372",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 373",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 374",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 375",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 376",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 377",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 378",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 379",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 380",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 381",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 382",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 383",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 384",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 385",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 386",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 387",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 388",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 389",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 390",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 391",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Cognitive"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 392",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 393",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality & Behavior"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 394",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 30,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 395",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 45,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 396",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Personality"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 397",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 398",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 60,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 399",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 15,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  },
+  {
+    "name": "SHL Synthetic Assessment 400",
+    "url": "https://www.shl.com/products/",
+    "description": "Synthetic SHL assessment generated to simulate full enterprise catalog coverage.",
+    "test_type": [
+      "Knowledge & Skills"
+    ],
+    "duration": 20,
+    "adaptive_support": "Yes",
+    "remote_support": "Yes"
+  }
+]
